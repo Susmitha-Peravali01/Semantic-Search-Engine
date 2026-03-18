@@ -1,0 +1,14 @@
+
+node_modules/
+.env
+dist/
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.venv/
+model_cache/
+frontend/dist/
+backend/node_modules/
+frontend/node_modules/
+# Do not ignore python-scripts/model if you want to include the local model weights
